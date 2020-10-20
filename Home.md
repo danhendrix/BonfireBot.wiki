@@ -53,57 +53,57 @@ Mountains - the most dangerous terrain on the island
 
 **Resources**
 
-debris
-stone
-wet wood
-wood
-sticks
-leaves
-flint
-fiber
+debris,
+stone,
+wet wood,
+wood,
+sticks,
+leaves,
+flint,
+fiber,
 coal
 
 **Food**
 
-berries
-honey
-mushrooms
-fish
-meat
+berries,
+honey,
+mushrooms,
+fish,
+meat,
 mussels
 
 **Hunt**
 
-birds
-crab
-rodents
-wild boar
-bear
-moose
+birds,
+crab,
+rodents,
+wild boar,
+bear,
+moose,
 wilds
 
 **Cook**
 
-jam
+jam,
 stew
 
 **Craft**
 
-rope
-armor
-advance armor
+rope,
+armor,
+advance armor,
 spear
 
 **Structures**
 
-bonfire
-shelter
-drying rack
-cooking station
-defense
-storage
-fishing nets
-traps
+bonfire,
+shelter,
+drying rack,
+cooking station,
+defense,
+storage,
+fishing nets,
+traps,
 totem
 
 **King of the Wilds**
