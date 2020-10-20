@@ -1,9 +1,11 @@
 Welcome to the BonfireBot wiki!
 
-**Welcome to Bonfire**						
+**Welcome to Bonfire**
+						
 In this survival game, you objective is simple. Build a bonfire. Keep it burning. Make it as big as possible. And maybe a passing ship nearby will rescue you. Sounds easy, except you'll have to manage your hunger, fight off attacks, and keep your sanity in-check.
 
-**How the game works**		
+**How the game works**	
+	
 Every 24 hours there is only 1 rescue window for a specific duration.
 Each rescue window requires a specific Bonfire level.			
 Every action you take increases hunger.			
@@ -11,12 +13,14 @@ When you die, you will automatically respawn as another shipwrecked surivor.
 Attacks take place from every 5 to 10 actions.	
 
 **Attributes**
+
 Hunger - from 100 full to 0 empty.					
 Health - your hit-points during combat. Correlates to how much inventory space you have.					
 Attack - the damage you deal based on your weapons lvl.					
 Feral - your insanity, based on how many action in a row are taken away from the beach.	
 
 **Commands**
+
 !help - gives you a list of commands
 !fire - tells you the status of your bonfire
 !fire add - adds wood to the fire
@@ -41,12 +45,14 @@ Feral - your insanity, based on how many action in a row are taken away from the
 
 
 **Terrain**
+
 Beach - starting location. The location of the bonfire
 Grasslands - 
 Forest - 
 Mountains - the most dangerous terrain on the island
 
 **Resources**
+
 debris
 stone
 wet wood
@@ -58,6 +64,7 @@ fiber
 coal
 
 **Food**
+
 berries
 honey
 mushrooms
@@ -66,6 +73,7 @@ meat
 mussels
 
 **Hunt**
+
 birds
 crab
 rodents
@@ -75,16 +83,19 @@ moose
 wilds
 
 **Cook**
+
 jam
 stew
 
 **Craft**
+
 rope
 armor
 advance armor
 spear
 
 **Structures**
+
 bonfire
 shelter
 drying rack
@@ -96,4 +107,5 @@ traps
 totem
 
 **King of the Wilds**
+
 The player with the most feral at any given time is the King of the Wilds.					
