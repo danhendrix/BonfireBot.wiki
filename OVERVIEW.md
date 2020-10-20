@@ -71,8 +71,11 @@ Feral - your insanity, based on how many action in a row are taken away from the
 **Terrain**
 
 Beach - starting location. The location of the bonfire
+
 Grasslands - 
+
 Forest - 
+
 Mountains - the most dangerous terrain on the island
 
 
