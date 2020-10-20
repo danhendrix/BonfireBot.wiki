@@ -67,6 +67,10 @@ Feral - your insanity, based on how many action in a row are taken away from the
 
 !stockpile take (resource) - takes 10 resouces from community
 
+!engage - fight an attack
+
+!run - avoid an attack
+
 
 **Terrain**
 
