@@ -9,9 +9,13 @@ In this survival game, you objective is simple. Build a bonfire. Keep it burning
 **How the game works**	
 	
 Every 24 hours there is only 1 rescue window for a specific duration.
-Each rescue window requires a specific Bonfire level.			
-Every action you take increases hunger.			
-When you die, you will automatically respawn as another shipwrecked surivor.			
+
+Each rescue window requires a specific Bonfire level.	
+		
+Every action you take increases hunger.	
+		
+When you die, you will automatically respawn as another shipwrecked surivor.
+			
 Attacks take place from every 5 to 10 actions.	
 
 
