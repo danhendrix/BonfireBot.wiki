@@ -17,9 +17,12 @@ Attacks take place from every 5 to 10 actions.
 
 **Attributes**
 
-Hunger - from 100 full to 0 empty.					
-Health - your hit-points during combat. Correlates to how much inventory space you have.					
-Attack - the damage you deal based on your weapons lvl.					
+Hunger - from 100 full to 0 empty.
+					
+Health - your hit-points during combat. Correlates to how much inventory space you have.
+					
+Attack - the damage you deal based on your weapons lvl.		
+			
 Feral - your insanity, based on how many action in a row are taken away from the beach.	
 
 
