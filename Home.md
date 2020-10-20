@@ -22,25 +22,45 @@ Feral - your insanity, based on how many action in a row are taken away from the
 **Commands**
 
 !help - gives you a list of commands
+
 !fire - tells you the status of your bonfire
+
 !fire add - adds wood to the fire
+
 !fire add (resource) - add that resource to fire
+
 !fire add all - add up to the amount your fire can handle
+
 !gather - collects resources in your current terrain
+
 !forage - collects food
+
 !hunt - hunts for beasts
+
 !fish - fishes on the beach
+
 !dry - dries 10 units of wet wood
+
 !move (location) - takes you to different terrains of the island
+
 !eat - eats 10 units of your food one hand
+
 !eat all - eats any and all food up to full health
+
 !cook (food) - cooks meat on fire or cooking station
+
 !heal - heals your hp. must have a shelter
+
 !craft (item) - crafts tools and structures for your survival
+
 !inventory - a look into your items and resources
+
 !status -  a look at your attributes
+
 !stockpile - tells you what is in storage
+
 !stockpile transfer - transfers 10 units of item specified to shared community storage
+
 !stockpile take (resource) - takes 10 resouces from community
 
 
